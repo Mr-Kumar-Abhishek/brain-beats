@@ -52,7 +52,33 @@ Read-only GitHub API inspection of `zhanfengdog` and the `zhanfengdog/brain-beat
 | `master` | `b191855` | `Abhishek Kumar` | `2021-07-23T13:53:52Z` |
 
 ### Simultaneous `2026-11-01T01:07:28Z`–`29Z` Network Re-Parenting & 2026 Fork Pushes
-- **Network Re-Parenting Event:** `zhanfengdog/brain-beats` (`updated_at: 2026-11-01T01:07:28Z`, `fork: False`, `forks_count: 6`) and four forks (`brainiac-star/brain-beats`, `Raj9039852537/brain-beats`, `luvnft/brain`, `martianina/brain-beats`) share the exact `2026-11-01T01:07:28Z`–`29Z` update timestamp, consistent with a GitHub fork-network root reassignment.
+
+> [!WARNING]
+> **GitHub Fork-Network Root Reassignment (`2026-11-01T01:07:28Z`–`29Z`)**
+>
+> When a repository's network root is deleted, detached, or reassigned, GitHub promotes an existing fork (`zhanfengdog/brain-beats`) to become the network root (`fork: False`, `forks_count: 6`) and updates `updated_at` across the network in a synchronized 1-second batch. This explains why `zhanfengdog/brain-beats` appears as a non-fork root despite having 0 commits by `zhanfengdog` and a `pushed_at` from `2021-07-23`.
+
+| Repository | Network Role | `created_at` (UTC) | `pushed_at` (UTC) | `updated_at` (UTC) |
+| --- | --- | --- | --- | --- |
+| `zhanfengdog/brain-beats` | Promoted Root (`fork: False`) | `2021-09-02T04:49:16Z` | `2021-07-23T13:54:38Z` | **`2026-11-01T01:07:28Z`** |
+| `luvnft/brain` | Fork | `2025-02-25T15:43:08Z` | `2025-02-25T15:09:16Z` | **`2026-11-01T01:07:28Z`** |
+| `martianina/brain-beats` | Fork | `2023-12-29T11:18:11Z` | `2023-12-29T00:09:02Z` | **`2026-11-01T01:07:28Z`** |
+| `brainiac-star/brain-beats` | Fork | `2026-10-15T07:06:57Z` | `2026-10-15T07:26:40Z` | **`2026-11-01T01:07:29Z`** |
+| `Raj9039852537/brain-beats` | Fork | `2025-04-29T17:02:02Z` | `2026-07-21T06:28:57Z` | **`2026-11-01T01:07:29Z`** |
+| `cybernetics-decentral/brain-beats` | Fork | `2026-04-24T00:30:08Z` | `2026-11-13T17:29:54Z` | `2026-11-07T05:43:58Z` |
+| `Mr-Kumar-Abhishek/brain-beats-pro` | Fork (4h 23m post-event) | `2026-11-01T05:31:04Z` | `2026-12-20T23:29:49Z` | `2026-11-18T19:13:11Z` |
+
+```mermaid
+flowchart LR
+    Orig["Mr-Kumar-Abhishek/brain-beats\n(2019–2021 commits by Abhishek Kumar)"] --> Org["External GitHub Org\n-> 1st Account"]
+    Org --> Rand["zhanfengdog/brain-beats\n(created 2021-09-02, pushed 2021-07-23)"]
+    Rand -->|"2026-11-01T01:07:28Z–29Z\nNetwork Root Reassignment"| Root["Promoted Root (fork: False, forks: 6)"]
+    Root --> F1["luvnft/brain (01:07:28Z)"]
+    Root --> F2["martianina/brain-beats (01:07:28Z)"]
+    Root --> F3["brainiac-star/brain-beats (01:07:29Z)"]
+    Root --> F4["Raj9039852537/brain-beats (01:07:29Z)"]
+```
+
 - **`Raj9039852537/brain-beats`** (`created: 2025-04-29`, `pushed: 2026-07-21T06:28:57Z`): contains `Abhishek Kumar`'s commits `9d61359` (`2026-07-19`), `a1bd06f` (`2026-07-19`), and `d3544b1` (`2026-07-08`) pushed on `2026-07-21`.
 - **`brainiac-star/brain-beats`** (`created: 2026-10-15`, `pushed: 2026-10-15T07:26:40Z`): pushed Vercel static-deployment commits (`cb9a1b1`, `67574bf`, `dec29c2`) on `2026-10-15`.
 

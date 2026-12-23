@@ -22,6 +22,19 @@ Because `brain-beats` was originally engineered in **2021 prior to LLM coding as
 
 > See [docs/cocomo-2000-report.md](docs/cocomo-2000-report.md) for the full SLOC breakdown, scale factors, effort multipliers, and pre-LLM 2021 scope notes.
 
+> [!WARNING]
+> **Forensic Spotlight: GitHub Fork-Network Re-Parenting (`2026-11-01T01:07:28Z`–`29Z`)**
+>
+> When an original repository leaves its network or is reassigned, GitHub promotes an older fork to become the new network root (`fork: False`) and simultaneously stamps `updated_at` across the entire fork network. Exactly **five repositories** in this network share the synchronized 1-second timestamp `2026-11-01T01:07:28Z`–`29Z`, proving `zhanfengdog/brain-beats` was promoted via a network re-parenting event (and `Mr-Kumar-Abhishek/brain-beats-pro` was created 4 hours 23 minutes later at `2026-11-01T05:31:04Z`):
+>
+> | Repository | Network Role | `updated_at` (UTC) | `pushed_at` (UTC) |
+> | --- | --- | --- | --- |
+> | `zhanfengdog/brain-beats` | Promoted Root (`fork: False`, `forks: 6`) | **`2026-11-01T01:07:28Z`** | `2021-07-23T13:54:38Z` |
+> | `luvnft/brain` | Fork | **`2026-11-01T01:07:28Z`** | `2025-02-25T15:09:16Z` |
+> | `martianina/brain-beats` | Fork | **`2026-11-01T01:07:28Z`** | `2023-12-29T00:09:02Z` |
+> | `brainiac-star/brain-beats` | Fork (Vercel deploy) | **`2026-11-01T01:07:29Z`** | `2026-10-15T07:26:40Z` |
+> | `Raj9039852537/brain-beats` | Fork | **`2026-11-01T01:07:29Z`** | `2026-07-21T06:28:57Z` |
+
 ---
 
 # Brain Beats — Clean-Room Zero-CDN Web Audio PWA
