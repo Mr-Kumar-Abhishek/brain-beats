@@ -10,7 +10,7 @@ This document records the transfer chain and verifiable Git metadata proving ori
 
 | Stage | Custody / State | Details |
 | --- | --- | --- |
-| **Stage 1** | Original Owner (`Mr-Kumar-Abhishek/brain-beats`) | Authored in June–July 2021 by `Abhishek Kumar` (`github.com:Mr-Kumar-Abhishek/brain-beats`) |
+| **Stage 1** | Original Owner (`Mr-Kumar-Abhishek/brain-beats`) | Authored from April 2019 (`2019-04-26`) through July 2021 by `Abhishek Kumar` (`github.com:Mr-Kumar-Abhishek/brain-beats`) and archived in the **GitHub Arctic Code Vault (2020-02-02 snapshot)** |
 | **Stage 2** | External GitHub Organization | Repository moved out of original owner's custody into an external organization |
 | **Stage 3** | First External GitHub Account | Transferred from the organization to a first external GitHub user account |
 | **Stage 4** | Second / Last Random GitHub Account (`zhanfengdog/brain-beats`) | Transferred to a second, random GitHub account (`zhanfengdog`) before being identified by the original owner (`Mr-Kumar-Abhishek`) |
@@ -28,6 +28,8 @@ Inspection of `zhanfengdog/brain-beats` via the GitHub API confirms the followin
 | **Commit `b191855`** | Authored by `Abhishek Kumar` (July 2021) | Part of original feature branch history |
 | **`pushedAt` Timestamp** | `2021-07-23T13:54:38Z` | Final push occurred in July 2021 |
 | **`createdAt` Timestamp** | `2021-09-02T04:49:16Z` | **Created 41 days AFTER final push** — signature of repo transfer |
+| **GitHub Arctic Code Vault** | `2020-02-02` snapshot (`Mr-Kumar-Abhishek/brain-beats`, commits from `2019-04-26`) | Permanent offline archival provenance under the original author |
+| **`zhanfengdog` Account Creation** | `2020-12-03T18:08:40Z` | **Created 10 months AFTER** the Arctic Code Vault snapshot and 19 months after initial commits |
 
 ## 3. Dubious Account Activity, All-9-Branch Audit & Fork-Network Re-Parenting
 
@@ -93,5 +95,5 @@ The transferred repository contains the complete 2021 human-authored Web Audio a
 ## 5. Ownership Recovery & Escalation Checklist
 
 1. **Public Provenance Re-Establishment:** Reclaim `Mr-Kumar-Abhishek/brain-beats` with a clean-room, test-verified rebuild and publish this forensic record in `README.md`, `docs/`, Issue `#1`, and GitHub Pages.
-2. **GitHub Support / DMCA Takedown:** Submit commit SHAs (`757055a`, `76d36ed`, `b191855`), `createdAt` vs `pushedAt` anomaly, and `Mr-Kumar-Abhishek` SSH/GPG commit provenance to GitHub Trust & Safety / DMCA.
+2. **GitHub Support / DMCA Takedown:** Submit commit SHAs (`757055a`, `76d36ed`, `b191855`), `createdAt` vs `pushedAt` anomaly, **GitHub Arctic Code Vault (`2020-02-02` snapshot)** archive provenance, and `Mr-Kumar-Abhishek` SSH/GPG commit provenance to GitHub Trust & Safety / DMCA.
 3. **Upfront Compensation Valuation:** Reference [docs/cocomo-2000-report.md](cocomo-2000-report.md) for the COCOMO II.2000 pre-LLM human engineering cost baseline.
