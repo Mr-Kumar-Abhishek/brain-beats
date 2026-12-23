@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brain Beats — Clean-Room Rebuild &amp; Ownership Theft Audit</title>
+  <meta name="theme-color" content="#0b0f19">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="container">
+    <section class="alert-banner" aria-label="Stolen Repository Dispatch">
+      <div class="badge">STOLEN REPOSITORY &amp; OWNERSHIP THEFT DISPATCH</div>
+      <h1>Brain Beats — Reclaimed Clean-Room Rebuild</h1>
+      <p>
+        The original <strong>Mr-Kumar-Abhishek/brain-beats</strong> repository (100% authored in June–July 2021 by
+        <strong>Abhishek Kumar</strong>, with merge commits <code>757055a</code>, <code>76d36ed</code>, and
+        <code>b191855</code> explicitly referencing <code>github.com:Mr-Kumar-Abhishek/brain-beats</code>) was
+        appropriated through another organization and transferred to an unrelated account
+        (<code>zhanfengdog/brain-beats</code>, showing <code>pushedAt: 2021-07-23T13:54:38Z</code> before its
+        <code>createdAt: 2021-09-02T04:49:16Z</code>).
+      </p>
+    </section>
+
+    <section class="comp-card" aria-label="COCOMO II.2000 Upfront Cost of Compensation">
+      <h2>Upfront Cost of Compensation (Built Without LLMs)</h2>
+      <p class="muted">
+        Pre-LLM 2021 human-authored Web Audio DSP &amp; PWA architecture — COCOMO II.2000
+        (<code>A = 2.94, B = 0.91, E = 1.0256, F = 0.3031</code>)
+      </p>
+      <div class="comp-grid" id="cocomo-summary">
+        <div><span>Measured SLOC</span><strong id="cocomo-sloc">708 SLOC (0.7080 KSLOC)</strong></div>
+        <div><span>Effort (Audio-DSP EAF 1.43)</span><strong id="cocomo-pm">2.95 PM (5.09 mo)</strong></div>
+        <div><span>Upfront Compensation (+20%)</span><strong id="cocomo-cost">$17,685 – $42,444</strong></div>
+      </div>
+    </section>
+
+    <section class="synth-card" aria-label="Brain Beats Web Audio Synthesizer">
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab active" data-tab="binaural">Binaural Beats</button>
+        <button type="button" class="tab" data-tab="monaural">Monaural Beats</button>
+        <button type="button" class="tab" data-tab="pure">Solfeggio &amp; Pure Tone</button>
+        <button type="button" class="tab" data-tab="noise">Noise Generator</button>
+      </div>
+
+      <p id="synth-readout" class="readout"></p>
+
+      <div class="panel" data-panel="carrier-beat">
+        <div class="presets" id="binaural-presets"></div>
+        <label class="control">
+          <span>Carrier Frequency: <strong id="carrier-val">200 Hz</strong></span>
+          <input id="carrier-hz" type="range" min="60" max="600" step="1" value="200">
+        </label>
+        <label class="control">
+          <span>Beat Frequency: <strong id="beat-val">6 Hz</strong></span>
+          <input id="beat-hz" type="range" min="1" max="50" step="0.5" value="6">
+        </label>
+      </div>
+
+      <div class="panel" data-panel="pure" hidden>
+        <div class="presets" id="solfeggio-presets"></div>
+        <label class="control">
+          <span>Pure Tone Frequency: <strong id="pure-val">528 Hz</strong></span>
+          <input id="pure-hz" type="range" min="60" max="1200" step="1" value="528">
+        </label>
+      </div>
+
+      <div class="panel" data-panel="noise" hidden>
+        <div class="presets" id="noise-presets"></div>
+      </div>
+
+      <label class="control">
+        <span>Master Output Volume (Safety Clamped): <strong id="gain-val">44%</strong></span>
+        <input id="master-gain" type="range" min="0" max="0.5" step="0.01" value="0.22">
+      </label>
+
+      <button type="button" id="play-toggle" class="play-btn">Start Audio Engine</button>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

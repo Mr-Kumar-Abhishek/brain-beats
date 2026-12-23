@@ -1,0 +1,14 @@
+{
+  "name": "brain-beats",
+  "version": "2.0.0",
+  "description": "Clean-room zero-CDN Web Audio PWA rebuild of Brain Beats (binaural beats, monaural beats, Solfeggio frequencies, pure tones, and noise synthesis) with ownership theft audit and COCOMO II.2000 compensation report.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/brain-beats.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Abhishek Kumar <Mr-Kumar-Abhishek>"
+}

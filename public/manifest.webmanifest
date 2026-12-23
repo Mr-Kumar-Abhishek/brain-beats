@@ -1,0 +1,16 @@
+{
+  "name": "Brain Beats",
+  "short_name": "BrainBeats",
+  "description": "Zero-CDN Web Audio synthesizer for binaural beats, monaural beats, Solfeggio frequencies, pure tones, and ambient noise.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
