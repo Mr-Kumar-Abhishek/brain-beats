@@ -7,6 +7,7 @@
 > - **100% of commits authored by `Abhishek Kumar`** (June–July 2021).
 > - Explicit merge commits referencing the original owner remote **`github.com:Mr-Kumar-Abhishek/brain-beats`** (`757055a`, `76d36ed`, `b191855`).
 > - **Transfer / Timestamp Anomaly:** `pushedAt` is **`2021-07-23T13:54:38Z`**, whereas `zhanfengdog/brain-beats` reports `createdAt: 2021-09-02T04:49:16Z` (created *after* the final commit — a signature of an unauthorized org-to-random-account transfer).
+> - **All-9-Branch & Fork-Network Audit:** All 9 branch tips (`2019-04-26` to `2021-07-23`) belong 100% to `Abhishek Kumar` with **0 commits by `zhanfengdog`** (the sole `fork: False` repo among `zhanfengdog`'s top 100 repos); `zhanfengdog/brain-beats` and 4 forks share a simultaneous `2026-11-01T01:07:28Z`–`29Z` network re-parenting timestamp, with 2026 fork-network pushes on `Raj9039852537/brain-beats` (`2026-07-21`) and `brainiac-star/brain-beats` (`2026-10-15`).
 >
 > Full forensic breakdown: [docs/ownership-theft-report.md](docs/ownership-theft-report.md) · Issue [`#1`](https://github.com/Mr-Kumar-Abhishek/brain-beats/issues/1)
 

@@ -29,7 +29,34 @@ Inspection of `zhanfengdog/brain-beats` via the GitHub API confirms the followin
 | **`pushedAt` Timestamp** | `2021-07-23T13:54:38Z` | Final push occurred in July 2021 |
 | **`createdAt` Timestamp** | `2021-09-02T04:49:16Z` | **Created 41 days AFTER final push** — signature of repo transfer |
 
-## 3. Original Scope Appropriated
+## 3. Dubious Account Activity, All-9-Branch Audit & Fork-Network Re-Parenting
+
+Read-only GitHub API inspection of `zhanfengdog` and the `zhanfengdog/brain-beats` fork network confirms:
+
+### Account & Push Audit (`zhanfengdog`)
+- **Sole Non-Fork Repository:** Out of 172 public repositories on `zhanfengdog` (first 100 inspected), `zhanfengdog/brain-beats` is the **only non-fork (`fork: False`) repository**.
+- **Zero Commits or Recent Pushes by `zhanfengdog`:** `zhanfengdog/brain-beats` has **0 recent public events** and `pushed_at: 2021-07-23T13:54:38Z` (no commits authored or pushed by `zhanfengdog`).
+
+### All 9 Branch Tips on `zhanfengdog/brain-beats` (100% `Abhishek Kumar`, 2019–2021)
+
+| Branch | Tip SHA | Author & Committer | Commit Timestamp |
+| --- | --- | --- | --- |
+| `elm` | `88f58ac` | `Abhishek Kumar` | `2019-04-26T03:17:22Z` |
+| `offline` | `1785c49` | `Abhishek Kumar` | `2019-10-21T17:27:49Z` |
+| `semi-worker` | `ee2fd95` | `Abhishek Kumar` | `2019-12-18T07:22:23Z` |
+| `volume` | `b1b8a4b` | `Abhishek Kumar` | `2020-06-19T16:08:58Z` |
+| `pure_tones` | `5916af0` | `Abhishek Kumar` | `2020-07-19T07:25:11Z` |
+| `gh-pages` | `418c4c5` | `Abhishek Kumar` | `2021-06-06T07:52:23Z` |
+| `noise` | `6e83673` | `Abhishek Kumar` | `2021-07-19T09:14:33Z` |
+| `dev` | `b191855` | `Abhishek Kumar` | `2021-07-23T13:53:52Z` |
+| `master` | `b191855` | `Abhishek Kumar` | `2021-07-23T13:53:52Z` |
+
+### Simultaneous `2026-11-01T01:07:28Z`–`29Z` Network Re-Parenting & 2026 Fork Pushes
+- **Network Re-Parenting Event:** `zhanfengdog/brain-beats` (`updated_at: 2026-11-01T01:07:28Z`, `fork: False`, `forks_count: 6`) and four forks (`brainiac-star/brain-beats`, `Raj9039852537/brain-beats`, `luvnft/brain`, `martianina/brain-beats`) share the exact `2026-11-01T01:07:28Z`–`29Z` update timestamp, consistent with a GitHub fork-network root reassignment.
+- **`Raj9039852537/brain-beats`** (`created: 2025-04-29`, `pushed: 2026-07-21T06:28:57Z`): contains `Abhishek Kumar`'s commits `9d61359` (`2026-07-19`), `a1bd06f` (`2026-07-19`), and `d3544b1` (`2026-07-08`) pushed on `2026-07-21`.
+- **`brainiac-star/brain-beats`** (`created: 2026-10-15`, `pushed: 2026-10-15T07:26:40Z`): pushed Vercel static-deployment commits (`cb9a1b1`, `67574bf`, `dec29c2`) on `2026-10-15`.
+
+## 4. Original Scope Appropriated
 
 The transferred repository contains the complete 2021 human-authored Web Audio application:
 - `index.html`, `binaural-base-beats.html`, `binaural-beats-generator.html`
@@ -37,7 +64,7 @@ The transferred repository contains the complete 2021 human-authored Web Audio a
 - `pure-tone-generator.html`, `pure-tones.html`, `solfeggio-frequency.html`
 - `noise.html`, `noise-processor/` (AudioWorklet), `js/`, `css/`, `manifest.json`, `sw.js`, `LICENSE`
 
-## 4. Ownership Recovery & Escalation Checklist
+## 5. Ownership Recovery & Escalation Checklist
 
 1. **Public Provenance Re-Establishment:** Reclaim `Mr-Kumar-Abhishek/brain-beats` with a clean-room, test-verified rebuild and publish this forensic record in `README.md`, `docs/`, Issue `#1`, and GitHub Pages.
 2. **GitHub Support / DMCA Takedown:** Submit commit SHAs (`757055a`, `76d36ed`, `b191855`), `createdAt` vs `pushedAt` anomaly, and `Mr-Kumar-Abhishek` SSH/GPG commit provenance to GitHub Trust & Safety / DMCA.
