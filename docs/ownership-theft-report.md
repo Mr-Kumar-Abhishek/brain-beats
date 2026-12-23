@@ -2,9 +2,18 @@
 
 ## 1. Executive Summary
 
-The original `Mr-Kumar-Abhishek/brain-beats` repository — authored in June–July 2021 by **Abhishek Kumar** (`Mr-Kumar-Abhishek`) — was taken through an external GitHub organization and subsequently transferred to an unrelated personal account: **`zhanfengdog/brain-beats`** (`git@github.com:zhanfengdog/brain-beats.git`).
+The original `Mr-Kumar-Abhishek/brain-beats` repository — authored in June–July 2021 by **Abhishek Kumar** (`Mr-Kumar-Abhishek`) — was moved to an external **GitHub organization**, then transferred across **two GitHub user accounts**, with the **last account being a random/unrelated account (`zhanfengdog/brain-beats`, `git@github.com:zhanfengdog/brain-beats.git`)**, before it was identified by the original owner (**Abhishek Kumar / `Mr-Kumar-Abhishek`**).
 
-This document records the verifiable Git metadata proving original authorship and ownership, alongside the recovery and DMCA/support escalation checklist.
+This document records the transfer chain and verifiable Git metadata proving original authorship and ownership, alongside the recovery and DMCA/support escalation checklist.
+
+### Observed Transfer Chain
+
+| Stage | Custody / State | Details |
+| --- | --- | --- |
+| **Stage 1** | Original Owner (`Mr-Kumar-Abhishek/brain-beats`) | Authored in June–July 2021 by `Abhishek Kumar` (`github.com:Mr-Kumar-Abhishek/brain-beats`) |
+| **Stage 2** | External GitHub Organization | Repository moved out of original owner's custody into an external organization |
+| **Stage 3** | First External GitHub Account | Transferred from the organization to a first external GitHub user account |
+| **Stage 4** | Second / Last Random GitHub Account (`zhanfengdog/brain-beats`) | Transferred to a second, random GitHub account (`zhanfengdog`) before being identified by the original owner (`Mr-Kumar-Abhishek`) |
 
 ## 2. Verified Git Forensic Evidence (`zhanfengdog/brain-beats`)
 

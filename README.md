@@ -1,7 +1,7 @@
 > [!CAUTION]
 > **STOLEN REPOSITORY & OWNERSHIP THEFT ALERT**
 >
-> The original `Mr-Kumar-Abhishek/brain-beats` repository — built **100% by hand without LLMs** in June–July 2021 — was appropriated through another GitHub organization and transferred to an unrelated personal account: **[`zhanfengdog/brain-beats`](https://github.com/zhanfengdog/brain-beats)** (`git@github.com:zhanfengdog/brain-beats.git`).
+> The original `Mr-Kumar-Abhishek/brain-beats` repository — built **100% by hand without LLMs** in June–July 2021 by **Abhishek Kumar (`Mr-Kumar-Abhishek`)** — was moved to an external **GitHub organization**, then transferred across **two GitHub user accounts**, with the **last account being a random/unrelated account (`zhanfengdog/brain-beats`, `git@github.com:zhanfengdog/brain-beats.git`)**, before it was identified by the original owner (**Abhishek Kumar / `Mr-Kumar-Abhishek`**).
 >
 > Verified Git forensic evidence inside `zhanfengdog/brain-beats`:
 > - **100% of commits authored by `Abhishek Kumar`** (June–July 2021).
